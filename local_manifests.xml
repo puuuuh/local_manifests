@@ -22,7 +22,7 @@
 
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernel" name="android_device_xiaomi_tanzanite-kernel" remote="puh" revision="6.12" />
-	<project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="puh" revision="hos3-test" /> -->
+	<project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="puh" revision="crdroid-12.10" /> -->
 
     <!-- Vendor -->
     <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="puh" revision="lineage-23.2" />
