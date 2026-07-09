@@ -22,10 +22,10 @@
 
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernel" name="android_device_xiaomi_tanzanite-kernel" remote="puh" revision="6.12" />
-	<project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="puh" revision="crdroid-12.10" /> -->
+	<project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="puh" revision="derpfest-16.2" /> -->
 
     <!-- Vendor -->
-    <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="puh" revision="lineage-23.2" />
+    <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="lineage" revision="lineage-23.2" />
     <project path="vendor/mediatek/ims" name="android_vendor_mediatek_ims" remote="millenium" revision="sixteen-qpr2" />
 
     <!-- Hardware -->
@@ -33,11 +33,12 @@
     <project path="hardware/mediatek" name="android_hardware_mediatek" remote="puh" revision="lineage-23.2" />
 
     <!-- Dolby -->
-    <project path="hardware/dolby" name="hardware_dolby" remote="switchoff" revision="sony-1.2" />
+    <project path="hardware/dolby" name="hardware_dolby" remote="switchoff" revision="Dolby-Vision-2.4" />
+    <project path="packages/apps/DolbyUI" name="packages_apps_DolbyUI" remote="switchoff" revision="16.0" />
 
     <!-- Other Repos -->
     <remove-project path="external/wpa_supplicant_8" />
-    <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="nx" revision="lineage-23.2" />
+    <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="nx" revision="16.2" />
     <project path="packages/apps/ViPER4AndroidFX" name="android_packages_apps_ViPER4AndroidFX" remote="ax" revision="v4a" />
 
 </manifest>
